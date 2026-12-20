@@ -1,6 +1,6 @@
 cask "morke" do
-  version "27.2.1,9"
-  sha256 "2ec3d33a0030a41a9fe4e714b68912724e25e1f5b48f1c1d38057e5aa18d1154"
+  version "27.2.1,10"
+  sha256 "93203119c867aa77936a676dab046d69a7711ef67e8a99523ea949eb7878fdd2"
 
   url "https://morke.co/releases/mac/Morke-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Morke"
